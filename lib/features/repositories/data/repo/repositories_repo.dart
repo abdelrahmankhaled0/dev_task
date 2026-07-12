@@ -9,9 +9,6 @@ class RepositoriesRepo {
       final res = await DioHelper.get(
         endPoint: "/users/square/repos",
         queryParameters: {"page": page, "per_page": 10},
-        headers: {
-          "Authorization": "Bearer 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",
-        },
       );
 
       if (res.statusCode == 200) {
